@@ -1,1 +1,3 @@
 Encore un exemple...
+
+![](https://raw.githubusercontent.com/s-hlm/wiki/main/Capture%20d%E2%80%99%C3%A9cran%202021-04-31%20%C3%A0%2009.24.40.png)
