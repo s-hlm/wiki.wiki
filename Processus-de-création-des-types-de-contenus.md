@@ -3,7 +3,7 @@
 2.	Thématique.
 3.	« Page : page d’introduction » (liminaires).
 4.	« Page : Introduction » (Thématique).
-5.	Fiche Fabricant
+5.	Fiche Fabricant.
 6.	« Page produits : Fiche produits » (Fiche Fabricant).
 7.	« Synthèse technique : Synthèse technique » (Fiche Fabricant)
 
@@ -15,12 +15,12 @@ Une rubrique regroupe un ensemble de thématiques correspondant chacune à une t
 ## Création
 1. Dans Sélection HLM, onglet « Contenu du catalogue », cliquer sur « Ajouter »
 2. Remplir le formulaire :
-- Saisir le titre de la rubrique à créer.
-- Choisir le modèle « Rubrique ».
-- Cliquer sur « Créer un brouillon ».
+> - Saisir le titre de la rubrique à créer.
+> - Choisir le modèle « Rubrique ».
+> - Cliquer sur « Créer un brouillon ».
 3. Apparaît une interface avec « Pas encore de pages »
 4. Définir les attributs de la rubrique, dans l’onglet « Réglages de la rubrique » :
-- Choisir la couleur.
+> - Choisir la couleur.
 5. Vérification : Le fil d’Ariane à côté de la mention « Rubrique » apparaît dans la couleur choisie. 
 NB : Si des contenus sont communs à plusieurs thématiques et appelés dans celles-ci (liens grâce à l’URL), les créer au niveau de la rubrique
 
@@ -32,17 +32,17 @@ Une thématique regroupe l’ensemble des fiches de produits en lien avec la pro
 ## Création
 1. Dans l’interface « Pas encore de pages » ou la liste des contenus de la rubrique, cliquer sur « Ajouter »
 2. Remplir le formulaire :
-- Saisir le titre de la thématique à créer.
-- Choisir le modèle « Thématique ».
-- Cliquer sur « Créer un brouillon.
+> - Saisir le titre de la thématique à créer.
+> - Choisir le modèle « Thématique ».
+> - Cliquer sur « Créer un brouillon.
 3. Apparition de la thématique créée dans la liste des contenus de la rubrique.
 4. Cliquer sur le nom de la rubrique créée pour faire apparaître une nouvelle interface qui propose deux types de contenus déjà créés :
-•	Une « Page : Introduction »
-•	Une « Fiche : Fabricant 1… »
+> - Une « Page : Introduction »
+> - Une « Fiche : Fabricant 1… »
  
 3.	Pour les attributs de la thématique, dans l’onglet « Réglages de la thématique » :
-- Saisir un sous-titre si nécessaire.
-- Sélectionner le(s) pictogramme(s) thématiques associé(s) (cocher et cliquer sur « OK »)
+> - Saisir un sous-titre si nécessaire.
+> - Sélectionner le(s) pictogramme(s) thématiques associé(s) (cocher et cliquer sur « OK »)
 4. Vérification : les pictogrammes sélectionnés apparaissent sous le libellé « Pictogrammes associés » 
 5. Validation des attributs : cliquer sur « Enregistrer » en bas à droite de l’écran.
  
@@ -78,14 +78,14 @@ La fiche Fabricant concerne la famille de produits/prestations présentée par l
 ## Contenu
 Elle va comporter :
 - Les données du fabricant : choisir la fiche de l’entreprise dans le menu (NB : penser à la créer si elle n’existe pas encore dans « Contenu partagé » [Lien vers la section d’explication correspondante].
-- Le libellé du logo HLM attribué lors du passage en jury : à écrire dans l’étiquette associée au logo Hlm [à corriger]  à redemander par un ticket
+- Le libellé du logo Hlm attribué lors du passage en jury : à écrire dans l’étiquette associée au logo Hlm [à corriger]  à redemander par un ticket
 - la durée de validité de la fiche : indiquer une plage (ex. 2020-2022) ou une date
 - les labels fabricants pour cette famille de produits ou de prestations :à sélectionner (dans ceux existants ou penser à le créer dans « Contenu partagé » pour pouvoir le sélectionner)
 ## Création
 1. Cliquer sur « Fiche : Fabricant 1.. »
-2. Une nouvelle interface apparaît comportant deux éléments :
-•	Une « Page produits : Fiche produits » = recto de la Fiche
-•	Une « Synthèse technique : Synthèse technique » = verso de la Fiche
+2. Une nouvelle interface apparaît comportant deux éléments : 
+- Une « Page produits : Fiche produits » = recto de la Fiche
+- Une « Synthèse technique : Synthèse technique » = verso de la Fiche
 
  
 4.	Le titre « Fabricant 1.. » peut être modifié en utilisant   qui apparaît à côté du libellé en haut de la page.
